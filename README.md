@@ -1,5 +1,7 @@
 # 福州｜有福之州，幸福之城
 
+GitHub Pages deployment enabled.
+
 沉浸式城市宣传首页 Demo，使用 Three.js 实时渲染场景，并由页面滚动控制镜头。
 
 ## 当前章节
