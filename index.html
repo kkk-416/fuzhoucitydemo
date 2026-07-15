@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>福州｜有福之州，幸福之城</title>
+    <meta name="description" content="沉浸式福州城市宣传体验：闽江、三坊七巷与烟台山。" />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      #scene-canvas { position: fixed !important; inset: 0 !important; width: 100vw !important; height: 100vh !important; z-index: 0 !important; pointer-events: none; }
+      .scene-section { z-index: 1; background: transparent !important; }
+      body { background: #6f8987; }
+      .scene-section::after { z-index: 0 !important; background: linear-gradient(90deg, rgba(27,52,53,.48), rgba(27,52,53,.06) 55%, rgba(27,52,53,.32)) !important; }
+      .hero-copy, .story-copy, .place-card, .taste-copy, .contact > div, .section-label, .hero-meta, .contact-email { z-index: 2; }
+    </style>
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="topbar">
+      <a class="brand" href="#top"><span>FUZHOU</span><small>有福之州</small></a>
+      <nav><a href="#story">探索</a><a href="#places">景点</a><a href="#taste">风味</a><a href="#contact">获取信息</a></nav>
+      <button class="lang" aria-label="切换语言">中 / EN</button>
+    </header>
+
+    <aside class="info-drawer" aria-hidden="true"><button class="drawer-close" aria-label="关闭">×</button><p class="eyebrow" id="drawer-kicker"></p><h3 id="drawer-title"></h3><p id="drawer-copy"></p><a class="text-link" href="mailto:2936085196@qq.com">获取旅行信息 <span>↗</span></a></aside>
+    <main id="top">
+      <section class="hero scene-section" data-scene="river">
+        <canvas id="scene-canvas" aria-label="福州沉浸式城市动态场景"></canvas>
+        <div class="hero-copy">
+          <p class="eyebrow">A CITY BLESSED BY WATER &amp; MOUNTAINS</p>
+          <h1>有福之州<br /><em>幸福之城</em></h1>
+          <p class="lead">闽江闽韵承千载，福山福水临福州</p>
+          <a class="outline-button" href="#story">向下探索 <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span>01 / 04</span><span>MIN RIVER · FUZHOU</span></div>
+      </section>
+
+      <section id="story" class="story scene-section" data-scene="oldtown">
+        <div class="section-label">01 — 古城文脉</div>
+        <div class="story-copy"><p class="eyebrow">THE MEMORY OF THE CITY</p><h2>一坊一巷<br /><em>都是福州的旧时光</em></h2><p>穿过三坊七巷的青石路，让千年的坊巷肌理与今日的生活，在同一束光里相遇。</p><button class="text-link info-trigger" data-place="san-fang">查看三坊七巷 <span>↗</span></button></div>
+      </section>
+
+      <section id="places" class="places scene-section" data-scene="yantai">
+        <div class="section-label">02 — 山海之间</div>
+        <div class="place-card"><p class="eyebrow">YANTAI MOUNTAIN</p><h2>烟台山<br /><em>江风把故事吹向远方</em></h2><p>沿着坡地与老建筑漫步，看闽江在城市之间流动。</p><button class="text-link info-trigger" data-place="yantai">查看烟台山 <span>↗</span></button></div>
+      </section>
+
+      <section id="taste" class="taste scene-section" data-scene="taste">
+        <div class="section-label">03 — 福州风味</div>
+        <div class="taste-copy"><p class="eyebrow">A TASTE OF FUZHOU</p><h2>一城山水<br /><em>也藏着一桌热气</em></h2><div class="food-list"><span>鱼丸</span><span>肉燕</span><span>佛跳墙</span><span>锅边</span></div><a class="outline-button" href="#contact">获取旅行信息 <span>→</span></a></div>
+      </section>
+
+      <section id="contact" class="contact scene-section" data-scene="night">
+        <div class="section-label">04 — 下一站福州</div><div><p class="eyebrow">PLAN YOUR JOURNEY</p><h2>来福州，<br /><em>把幸福带回家</em></h2><p>获取景点、美食与路线信息。</p><a class="outline-button" href="mailto:2936085196@qq.com">联系旅行顾问 <span>↗</span></a></div><p class="contact-email">2936085196@qq.com</p>
+      </section>
+    </main>
+    <div class="scroll-hint">SCROLL TO EXPLORE <span></span></div>
+    <script type="module" src="./app.js?v=editorial-v14"></script>
+  </body>
+</html>

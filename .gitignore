@@ -1,0 +1,12 @@
+node_modules/
+server*.log
+tunnel*.log
+assets/*.mp4
+!assets/scenes/
+!assets/scenes/*.mp4
+reference.mp4
+source.mp4
+video_*/
+*.jpg
+*.png
+*.tmp
