@@ -1,4 +1,4 @@
-import * as THREE from './node_modules/three/build/three.module.js';
+import * as THREE from './vendor/three/three.module.js';
 
 const canvas = document.querySelector('#scene-canvas');
 const audio=document.createElement('audio'); audio.src='./assets/fuzhou-theme.mp3'; audio.loop=true; audio.preload='auto'; audio.volume=.58; document.body.appendChild(audio);
